@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Template-Toolkit-3.102.tar.gz",
+      "gost12": "f0ec4c3e6d62d8354b79262e07b6760fe0b967c7b1aa1752b928009fde03bb64",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Template-Toolkit-3.102.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/T/TO/TODDR/Template-Toolkit-3.102.tar.gz",
+      "sha256": "d161c89dee9b213a7c55709ea782e2dd5923dbd1215b9576612889e6e74a2e06",
+      "size": 522811,
+      "token": "https://cpan.metacpan.org/authors/id/T/TO/TODDR/Template-Toolkit-3.102.tar.gz",
+      "wanted": "Template-Toolkit-3.102.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Template-Toolkit",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.102-1",
+    "name": "perl-Template-Toolkit",
+    "release": "1",
+    "version": "3.102"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Template-Toolkit.spec",
+    "gost12": "38481663453a83f0028123923c66b29949b3149656f157eaed0f1a7b3038f858",
+    "preprocessed_sha256": "8828bfe43de960007b3b793f7a2b29f2e5dd146ccb4878267b77c5be5e8b65f6",
+    "sha256": "3274dcb190e0c8ea0efa1805eceb390a19923698aecc6a5da9fb9235e4bef3a7"
+  }
+}

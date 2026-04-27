@@ -1,0 +1,113 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-template-toolkit:perl-template-toolkit:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "perl",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(Test::More)",
+      "perl-devel"
+    ],
+    "Obsoletes": [
+      "perl-Template-Toolkit-examples < 2.22-1"
+    ],
+    "Provides": [
+      "perl-Template-Toolkit-examples = 3.102-1"
+    ],
+    "Requires": [
+      "perl(Encode)",
+      "perl(File::Temp)",
+      "perl(HTML::Entities)",
+      "perl(Image::Info)",
+      "perl(Math::Trig)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Template-Toolkit@3.102-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "9eac032c73e34f463feca81dbe6ca0daf9e1257d44754c2dea651f651ef829d8",
+  "metadata_format": 2,
+  "package_dir": "perl-Template-Toolkit",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Template-Toolkit.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Template-Toolkit-3.102.tar.gz",
+        "gost12": "f0ec4c3e6d62d8354b79262e07b6760fe0b967c7b1aa1752b928009fde03bb64",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Template-Toolkit-3.102.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/T/TO/TODDR/Template-Toolkit-3.102.tar.gz",
+        "sha256": "d161c89dee9b213a7c55709ea782e2dd5923dbd1215b9576612889e6e74a2e06",
+        "size": 522811,
+        "token": "https://cpan.metacpan.org/authors/id/T/TO/TODDR/Template-Toolkit-3.102.tar.gz",
+        "wanted": "Template-Toolkit-3.102.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.102-1",
+    "gost12": "38481663453a83f0028123923c66b29949b3149656f157eaed0f1a7b3038f858",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Template-Toolkit",
+    "preprocessed_sha256": "8828bfe43de960007b3b793f7a2b29f2e5dd146ccb4878267b77c5be5e8b65f6",
+    "release": "1",
+    "sha256": "3274dcb190e0c8ea0efa1805eceb390a19923698aecc6a5da9fb9235e4bef3a7",
+    "summary": "Template processing system",
+    "url": "http://www.template-toolkit.org/",
+    "version": "3.102"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "www.template-toolkit.org"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.template-toolkit.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Template-Toolkit",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Template-Toolkit"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.102-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3274dcb190e0c8ea0efa1805eceb390a19923698aecc6a5da9fb9235e4bef3a7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9eac032c73e34f463feca81dbe6ca0daf9e1257d44754c2dea651f651ef829d8"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Template-Toolkit@3.102-1",
+      "type": "library",
+      "version": "3.102-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d161c89dee9b213a7c55709ea782e2dd5923dbd1215b9576612889e6e74a2e06"
+        }
+      ],
+      "name": "Template-Toolkit-3.102.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/T/TO/TODDR/Template-Toolkit-3.102.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Template-Toolkit-3.102.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.template-toolkit.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Template-Toolkit",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Template-Toolkit"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.102-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3274dcb190e0c8ea0efa1805eceb390a19923698aecc6a5da9fb9235e4bef3a7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9eac032c73e34f463feca81dbe6ca0daf9e1257d44754c2dea651f651ef829d8"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Template-Toolkit@3.102-1",
+      "type": "library",
+      "version": "3.102-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
